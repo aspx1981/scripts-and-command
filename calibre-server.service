@@ -1,0 +1,51 @@
+
+[Unit]
+Description=Calibre book server
+After=network.target
+
+[Service]
+# Type=forking
+Type=simple
+User=calibre
+Group=books
+RuntimeDirectory=calibre
+RuntimeDirectoryMode=0775
+PIDFile=/run/calibre/calibre-server.pid
+ExecStart=/usr/bin/calibre-server \
+#    --username="%i" \
+#    --with-library="/home/%i/Calibre Library/" \
+    --pidfile=/run/calibre/calibre-server.pid \
+#    --url-prefix=/books \
+#
+#    --max-cover=600x800 \
+#    --max-opds-items=30 \
+#    --max-opds-ungrouped-items=100 \
+#    --daemonize \
+    --listen-on=127.0.0.1 \
+    --enable-local-write \
+    --enable-auth \
+    --auth-mode auto \
+    --userdb="/opt/calibre/calibre-server-users.sqlite" \
+    --ajax-timeout=3600 \
+    --compress-min-size=1048000 \
+    --max-job-time=60 \
+    --max-jobs=4 \
+    --max-request-body-size=1024 \
+    --timeout=3600 \
+    --enable-use-sendfile \
+    --port=8180 \
+    --log="/var/log/calibre/calibre.log" \
+    --access-log="/var/log/calibre/calibre.log" \
+    /var/media/libraries/XXXXXX \
+    /var/media/libraries/XXXXXX \
+    /var/media/libraries/XXXXXX \
+    /var/media/libraries/XXXXXX \
+    /var/media/libraries/XXXXXX \
+    /var/media/libraries/XXXXXX \
+# WorkingDirectory=/opt/calibre
+#
+#Restart=on-abort
+
+[Install]
+WantedBy=multi-user.target
+Alias=calibre.service
