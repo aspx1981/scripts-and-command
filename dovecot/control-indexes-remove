@@ -1,1 +1,1 @@
-find /var/mail/localhost/*/Maildir/ -type f \( -name "dovecot.index*" -o -name "dovecot.list.index*" -o -name "dovecot-uidlist*" -o -name "dovecot.mailbox.log*"  \) -delete
+find /var/mail/localhost/*/Maildir/ -type f \( -name "dovecot-uidvalidity*" -o  -name "dovecot.index.cache*"  -o  -name "dovecot.index.log*" -o -name "dovecot.list.index*" -o -name "dovecot-uidlist*" -o -name "dovecot.mailbox.log*"  \) -delete
