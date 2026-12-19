@@ -1,0 +1,1 @@
+doveadm mailbox list -u user@example.com | xargs -I{} doveadm force-resync -u user@example.com "{}"
