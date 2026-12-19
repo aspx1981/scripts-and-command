@@ -1,0 +1,1 @@
+for f in *.mkv ; do /usr/bin/mkvpropedit "$f" --tags all: -d title --delete-attachment 1; done
