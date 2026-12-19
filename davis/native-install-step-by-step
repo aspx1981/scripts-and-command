@@ -1,1 +1,15 @@
-
+apt install git php-curl php-gd php-xml php-zip php-sqlite3
+useradd -s /usr/sbin/nologin -r -c DaviServer -m -d /opt/davis/home -U davis -u 99
+git clone https://github.com/tchapi/davis.git /opt/davis/github
+cp /opt/davis/github/.env /opt/davis/.env
+set VARIABLES in your .env.local file (APP_ENV=prod, APP_SECRET: openssl rand -hex 16, APP_TIMEZONE, DATABASE_URL="sqlite:///%kernel.project_dir%/var/../../../data/davis.current.sqlite3", ADMIN_PASSWORD, IMAP_AUTH_URL, IMAP_ENCRYPTION_METHOD, IMAP_CERTIFICATE_VALIDATION, IMAP_AUTH_USER_AUTOCREATE, INVITE_FROM_ADDRESS, UPDATE_CHECK_ENABLED, LOG_FILE_PATH)
+composer install --no-dev --optimize-autoloader
+mkdir /opt/davis/data /opt/davis/prod /opt/davis/log /opt/davis/prod/release-5.6.4
+sqlite3 /opt/davis/data/davis.sqlite3 "VACUUM;"
+chown davis:www-data -R /opt/davis/data
+cp -r symfony.lock composer.lock composer.json bin public config templates translations migrations .php-cs-fixer.php phpunit.xml.dist psalm.xml psalm-baseline.xml .hadolint.yaml src /opt/davis/prod/release-5.6.4
+ln -s /opt/davis/.env /opt/davis/prod/release-5.6.4/.env
+bin/console doctrine:migrations:migrate
+cp ./docker/configurations/nginx.conf /etc/nginx/sites-available/nginx-davis.conf
+ln -s /etc/nginx/sites-available/nginx-davis.conf /etc/nginx/sites-enabled/nginx-davis.conf
+edit nginx.conf for SSL and other local parameters
