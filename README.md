@@ -1,1 +1,3 @@
-# scripts-and-command
+# scripts
+# commands
+# configs
