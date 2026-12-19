@@ -1,0 +1,1 @@
+for f in *.mkv ; do /usr/lib/jellyfin-ffmpeg/ffprobe -select_streams v -show_frames -show_entries frame=pict_type -of csv "$f"| grep -n I | cut -d ':' -f 1 > "${f%.mkv}_i.txt" ; done
