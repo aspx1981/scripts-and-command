@@ -1,0 +1,5 @@
+for f in *,S=*; do
+  actual_size=$(wc -c < "$f" | tr -d ' ')
+  new_name=$(echo "$f" | sed -E "s/,S=[0-9]+/,S=${actual_size}/")
+  mv -n -- "$f" "$new_name"
+done
