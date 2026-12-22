@@ -1,0 +1,1 @@
+find / -path /tmp -prune -o -name '*.*' -print
