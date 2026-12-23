@@ -1,1 +1,9 @@
-https://oit.cloud/posts/2024-10-22-dovecot-sieve-image-fetching/
+sieve sanification:
+  1. OIT
+      a. https://oit.cloud/posts/2024-10-22-dovecot-sieve-image-fetching/
+  2. Grepular 
+      a. https://www.grepular.com
+      b. https://gitlab.com/grepular/sanimail
+      c. https://pkg.go.dev/gitlab.com/grepular/sanimail
+  3.  Fix-User-Agent retrieval
+      a. https://scrape.do/blog/python-requests-403-forbidden/#fix-1-replace-the-default-user-agent
