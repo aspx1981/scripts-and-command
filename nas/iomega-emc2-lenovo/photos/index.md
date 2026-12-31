@@ -10,4 +10,5 @@
 <img src="https://github.com/aspx1981/scripts-and-command/blob/main/nas/iomega-emc2-lenovo/photos/Chip_USB30.sm.jpg">
 <img src="https://github.com/aspx1981/scripts-and-command/blob/main/nas/iomega-emc2-lenovo/photos/Memory.sm.jpg">
 <img src="https://github.com/aspx1981/scripts-and-command/blob/main/nas/iomega-emc2-lenovo/photos/PCIe.sm.jpg">
-<img src="https://github.com/aspx1981/scripts-and-command/blob/main/nas/iomega-emc2-lenovo/photos/Plata.sm.jpg">
+<img src="https://github.com/aspx1981/scripts-and-command/blob/main/nas/iomega-emc2-lenovo/photos/Plata.sm.webp">
+<img src="https://github.com/aspx1981/scripts-and-command/blob/main/nas/iomega-emc2-lenovo/photos/px6_serial_connector.png">
