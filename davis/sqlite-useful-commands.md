@@ -1,1 +1,2 @@
-select * from calendarobjects where calendarid=28 and instr(calendardata, CAST('APPLE' AS BLOB)) = 0;
+# Search inside calendar VEVENT items containing text as Binary Data:
+select * from calendarobjects where calendarid= XX and instr(calendardata, CAST('XXXX' AS BLOB)) > 0;
