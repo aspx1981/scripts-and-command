@@ -7,3 +7,4 @@
 <img src="https://github.com/aspx1981/scripts-and-command/blob/main/nas/iomega-emc2-lenovo/bios/Screenshot%202026-12-31%20003105.png">
 <img src="https://github.com/aspx1981/scripts-and-command/blob/main/nas/iomega-emc2-lenovo/bios/Screenshot%202026-12-31%20003127.png">
 <img src="https://github.com/aspx1981/scripts-and-command/blob/main/nas/iomega-emc2-lenovo/bios/624321714_AdjustedGRUPFileInfo.thumb.JPG.6e3249042614c13c4bfe0a268915d25f.JPG">
+<img src="https://github.com/aspx1981/scripts-and-command/blob/main/nas/iomega-emc2-lenovo/bios/59b7b67a7da5f_ScreenShot2017-09-12at5_25_20PM.jpg.94aada36cdc3023f6ef96ee5afa73292.thumb.jpg.2782a0a7faf6b841e1192bbcf8cfe5bf.jpg">
