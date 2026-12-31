@@ -4,3 +4,10 @@
 <img src="https://github.com/aspx1981/scripts-and-command/blob/main/nas/iomega-emc2-lenovo/photos/iomega_px6_300d_inside_left.jpg">
 <img src="https://github.com/aspx1981/scripts-and-command/blob/main/nas/iomega-emc2-lenovo/photos/iomega_px6_300d_inside_right.jpg">
 <img src="https://github.com/aspx1981/scripts-and-command/blob/main/nas/iomega-emc2-lenovo/photos/iomega_px6_300d_board.jpg">
+<img src="https://github.com/aspx1981/scripts-and-command/blob/main/nas/iomega-emc2-lenovo/photos/Chip_Ethernet.sm.jpg">
+<img src="https://github.com/aspx1981/scripts-and-command/blob/main/nas/iomega-emc2-lenovo/photos/Chip_NAND.sm.jpg">
+<img src="https://github.com/aspx1981/scripts-and-command/blob/main/nas/iomega-emc2-lenovo/photos/Chip_HDD_2.sm.jpg">
+<img src="https://github.com/aspx1981/scripts-and-command/blob/main/nas/iomega-emc2-lenovo/photos/Chip_USB30.sm.jpg">
+<img src="https://github.com/aspx1981/scripts-and-command/blob/main/nas/iomega-emc2-lenovo/photos/Chip_Memory.sm.jpg">
+<img src="https://github.com/aspx1981/scripts-and-command/blob/main/nas/iomega-emc2-lenovo/photos/Chip_PCIe.sm.jpg">
+<img src="https://github.com/aspx1981/scripts-and-command/blob/main/nas/iomega-emc2-lenovo/photos/Chip_Plata.sm.jpg">
