@@ -1,11 +1,11 @@
 # Zone transfer test:
-    get authoritative NS
+-     get authoritative NS
 nslookup -type=ns domain.com \
-open nslookup
+-     open nslookup
 nslookup\
--connect authoritative NS
+-     connect authoritative NS
 server ns1.domain.com\
--request all type records
+-     request all type records
 set type=any\
--list zone
+-     list zone
 ls -d domain.com
